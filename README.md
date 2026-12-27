@@ -242,6 +242,7 @@
 | [0204-count-primes](https://github.com/muskansangwan-coder/DSA/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/muskansangwan-coder/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/muskansangwan-coder/DSA/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/muskansangwan-coder/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/muskansangwan-coder/DSA/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/muskansangwan-coder/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/muskansangwan-coder/DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -387,4 +388,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1051-height-checker](https://github.com/muskansangwan-coder/DSA/tree/main/1051-height-checker/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/muskansangwan-coder/DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
