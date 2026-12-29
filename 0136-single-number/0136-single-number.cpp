@@ -1,11 +1,12 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        int number = 0;
+        int single = 0;
 
-        for(int num : nums)
-            number ^= num;
+        for(int num : nums){
+            single ^= num;
+        }
 
-        return number;
+        return single;
     }
 };
