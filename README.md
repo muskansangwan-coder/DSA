@@ -403,6 +403,7 @@
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/muskansangwan-coder/DSA/tree/main/0075-sort-colors/) | Medium |
 | [1051-height-checker](https://github.com/muskansangwan-coder/DSA/tree/main/1051-height-checker/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -413,4 +414,8 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/muskansangwan-coder/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/muskansangwan-coder/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/muskansangwan-coder/DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
