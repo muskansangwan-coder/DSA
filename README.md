@@ -418,4 +418,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/muskansangwan-coder/DSA/tree/main/0075-sort-colors/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/muskansangwan-coder/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
