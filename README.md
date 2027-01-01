@@ -39,6 +39,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/muskansangwan-coder/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/muskansangwan-coder/DSA/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/muskansangwan-coder/DSA/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/muskansangwan-coder/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/muskansangwan-coder/DSA/tree/main/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/muskansangwan-coder/DSA/tree/main/0031-next-permutation/) | Medium |
@@ -96,6 +97,7 @@
 | [0011-container-with-most-water](https://github.com/muskansangwan-coder/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/muskansangwan-coder/DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/muskansangwan-coder/DSA/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/muskansangwan-coder/DSA/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/muskansangwan-coder/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/muskansangwan-coder/DSA/tree/main/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/muskansangwan-coder/DSA/tree/main/0031-next-permutation/) | Medium |
@@ -173,6 +175,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/muskansangwan-coder/DSA/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/muskansangwan-coder/DSA/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/muskansangwan-coder/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/muskansangwan-coder/DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/muskansangwan-coder/DSA/tree/main/0217-contains-duplicate/) | Easy |
